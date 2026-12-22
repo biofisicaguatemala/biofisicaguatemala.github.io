@@ -2,7 +2,7 @@
 layout: page
 title: Escuelas
 nav: true
-nav_order: 2
+nav_order: 3
 sitemap: false
 dropdown: true
 # Options of the drop-down menu. To add one, copy the two lines and change them.

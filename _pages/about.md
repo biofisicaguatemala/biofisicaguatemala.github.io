@@ -27,7 +27,7 @@ Con los años, esperamos crear una comunidad académica referente en Guatemala q
 ## Organizadores
 
 <div class="row row-cols-2 projects pt-3 pb-3">
-  {% include people_horizontal.html name="Manuel Vásquez" affiliation="Instituto Gulbekian" url="https://www.linkedin.com/in/manuvasquez1/?isSelfProfile=false" img="assets/img/manuelvasquez.jpeg" %}
+  {% include people_horizontal.html name="Manuel Vásquez" affiliation="Instituto Gulbenkian" url="https://www.linkedin.com/in/manuvasquez1/?isSelfProfile=false" img="assets/img/manuelvasquez.jpeg" %}
   {% include people_horizontal.html name="Giovanni Ramírez García" affiliation="Universidad de San Carlos de Guatemala" url="https://scholar.google.com/citations?user=ACBzEfUAAAAJ&hl=en" img="assets/img/giovanniramirez.png" %}
   {% include people_horizontal.html name="Edith Villegas" affiliation="International Center for Theoretical Physics (ICTP)" url="https://edithvillegas.github.io/" img="assets/img/evillegas.png" %}
   {% include people_horizontal.html name="Carlos Enmanuel Soto Lopez" affiliation="National Institute of Oceanography and Applied Geophysics (OGS)" url="https://www.ogs.it/en/users/carlos-enmanuel-soto-lopez" img="assets/img/carlossoto.jpg" %}
