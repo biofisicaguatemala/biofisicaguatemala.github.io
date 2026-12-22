@@ -18,11 +18,11 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Nuestro propósito es crear un espacio interdisciplinario donde jóvenes científicos guatemaltecos puedan formarse, colaborar y descubrir nuevas formas de entender la vida a través de herramientas cuantitativas.
+Nuestro propósito es crear un espacio interdisciplinario donde jóvenes científicos centroamericanos puedan formarse, colaborar y descubrir nuevas formas de entender la vida a través de herramientas cuantitativas.
 
-Con la misión de impulsar la formación de estudiantes y egresados de ciencias físicas, biológicas y afines en métodos cuantitativos de vanguardia, ofreciendo capacitación gratuita y de alta calidad en biofísica, neurociencia, ecología, estadística e inteligencia artificial aplicada a la biología. Nuestro compromiso es fortalecer las capacidades científicas en Guatemala y abrir oportunidades de investigación interdisciplinaria que trasciendan fronteras.
+Con la misión de impulsar la formación de estudiantes y egresados de ciencias físicas, biológicas y afines en métodos cuantitativos de vanguardia, ofreciendo capacitación gratuita y de alta calidad en biofísica, neurociencia, ecología, estadística e inteligencia artificial aplicada a la biología. Nuestro compromiso es fortalecer las capacidades científicas en Centro América y abrir oportunidades de investigación interdisciplinaria que trasciendan fronteras.
 
-Con los años, esperamos crear una comunidad académica referente en Guatemala que inspire, conecte y forme a la próxima generación de científicos en biofísica y ciencias de la vida cuantitativas, fomentando redes de colaboración entre universidades, instituciones nacionales e internacionales, y contribuyendo a que Guatemala se posicione como un actor clave en la investigación científica interdisciplinaria.
+Con los años, esperamos crear una comunidad académica referente en Centro América que inspire, conecte y forme a la próxima generación de científicos en biofísica y ciencias de la vida cuantitativas, fomentando redes de colaboración entre universidades, instituciones nacionales e internacionales, y contribuyendo a que Centro América se posicione como un actor clave en la investigación científica interdisciplinaria.
 
 ## Organizadores
 
