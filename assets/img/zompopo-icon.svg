@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 20 51 51">
+  <!-- Browser tab icon: one ant, dark on light tabs and light on dark tabs -->
+  <style>
+    g { color: #111; }
+    @media (prefers-color-scheme: dark) { g { color: #f2f2f7; } }
+  </style>
+  <g fill="currentColor">
+    <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M28 48 L20 51 L14 58"/>
+      <path d="M35 48 L33 53 L29 58"/>
+      <path d="M42 47 L48 51 L52 58"/>
+      <path d="M50.5 45.5 Q54 46.5 53 43.2"/>
+      <path d="M48 40.5 L52 35.5 L57 36.5"/>
+      <path d="M46 40.2 L48 33.5 L53 32"/>
+    </g>
+    <ellipse cx="19" cy="44" rx="9.8" ry="7" transform="rotate(-14 19 44)"/>
+    <circle cx="28.5" cy="46.2" r="2.4"/>
+    <ellipse cx="35.5" cy="46.2" rx="6.4" ry="4.2" transform="rotate(-4 35.5 46.2)"/>
+    <ellipse cx="45.8" cy="44.2" rx="5.8" ry="5.1" transform="rotate(10 45.8 44.2)"/>
+  </g>
+</svg>
