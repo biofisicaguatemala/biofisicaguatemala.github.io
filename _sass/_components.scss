@@ -287,12 +287,25 @@ hr.section-divider {
   margin: 2.5rem 0 1.5rem;
 }
 
-// Cards on the Eventos page: every poster gets the same size, showing its top part
+// Cards on the Eventos page: every poster gets the same size and is shown whole
 .eventos {
+  .row {
+    justify-content: center;
+
+    @media (min-width: 576px) {
+      justify-content: flex-start;
+    }
+  }
+
+  .col {
+    flex: 0 0 270px;
+    max-width: 270px;
+    margin-bottom: 1.5rem;
+  }
+
   .card-img-top {
-    height: 240px;
-    object-fit: cover;
-    object-position: top;
+    aspect-ratio: 210 / 297; // A4 poster
+    object-fit: contain;
   }
 
   .card-title {

@@ -35,27 +35,43 @@ Visita la descripción en la página de ICTP: Physics Without Frontiers [(aquí)
 
 ### 1. Herramientas estadísticas y probabilidad
 
-_Profesor: Javier Aguilar, Universidad de Padua, Italia_
+_Profesor: Javier Aguilar, Universidad de Padua, Italia_<br>
+_Sesiones prácticas: Carlos Soto_
 
 Debido a la complejidad de los sistemas biológicos, la teoría de la probabilidad se ha convertido en un marco fundamental para su estudio cuantitativo. Desde variables aleatorias y distribuciones de probabilidad hasta modelos estocásticos de sistemas dinámicos, este módulo ofrece sesiones prácticas de análisis de datos y modelado de procesos estocásticos, proporcionando habilidades esenciales para la investigación cuantitativa en las ciencias de la vida.
 
+<a href="https://youtube.com/playlist?list=PLWIxE7pko_NXwR01ql8uX5YvPQM2IqXS4&amp;si=dG3_y7fBrqU3iHCH"><i class="fa-brands fa-youtube"></i> Videos (en español)</a> &nbsp;·&nbsp;
+<a href="https://github.com/jvrglr/Biofisica_Guatemala_probability_and_statistical_thinking"><i class="fa-brands fa-github"></i> Repositorio</a>
+
 ### 2. Ecología y evolución
 
-_Profesor: Jacopo Grilli, Centro Internacional de Física Teórica (ICTP), Italia_
+_Profesor: Jacopo Grilli, Centro Internacional de Física Teórica (ICTP), Italia_<br>
+_Sesiones prácticas: Manuel Vásquez_
 
 ¿Cómo crecen, compiten y evolucionan las poblaciones? Este módulo introduce modelos cuantitativos que describen las interacciones ecológicas y el cambio evolutivo. Los participantes explorarán cómo modelos matemáticos sencillos pueden describir sistemas biológicos complejos, incluyendo el clásico experimento de Luria-Delbrück, que reveló el papel del azar en la evolución.
 
+<a href="https://youtube.com/playlist?list=PLWIxE7pko_NWsED6xojyqpVwCwzvKDzy2&amp;si=J_lUJwntcJs5dkN5"><i class="fa-brands fa-youtube"></i> Videos (en inglés)</a>
+
 ### 3. Aprendizaje Automático Aplicado a Moléculas y Proteínas
 
-_Profesora: Francesca Cuturello, Area Science Park, Italia_
+_Profesora: Francesca Cuturello, Area Science Park, Italia_<br>
+_Sesiones prácticas: Edith Villegas_
 
 Las secuencias biológicas contienen patrones estadísticos complejos moldeados por la evolución. Este módulo introduce cómo el aprendizaje automático puede descubrir relaciones significativas en datos moleculares. Partiendo del dogma central y los alineamientos de secuencias múltiples, los participantes explorarán cómo los modelos estadísticos inspirados en la física revelan la estructura de las secuencias biológicas, utilizando herramientas de IA para conectar datos, inferencia y función molecular.
 
+<a href="https://youtube.com/playlist?list=PLWIxE7pko_NUv7fMSUU2kosIepYwe_qyA&amp;si=MJQGyWyuHg9LTRYg"><i class="fa-brands fa-youtube"></i> Videos (en inglés)</a> &nbsp;·&nbsp;
+<a href="https://youtube.com/playlist?list=PLWIxE7pko_NWEeOM9z9KvegLELMYP5wP9&amp;si=3gmdAegJKMCLmHOs"><i class="fa-brands fa-youtube"></i> Videos de los ejercicios (en español)</a> &nbsp;·&nbsp;
+<a href="https://github.com/edithvillegas/biofisica-guatemala"><i class="fa-brands fa-github"></i> Repositorio</a>
+
 ### 4. Neurociencia
 
-_Profesor: Fernando Lehue, Universidad de Valparaíso, Chile_
+_Profesor: Fernando Lehue, Universidad de Valparaíso, Chile_<br>
+_Sesiones prácticas: Joshua Lemus_
 
 ¿Cómo podemos modelar el cerebro como un sistema físico? Este módulo introduce los principios de los modelos cerebrales completos que reproducen patrones medibles de actividad neuronal utilizando anatomía, conectividad y dinámica. Los participantes construirán y analizarán modelos dinámicos simplificados para explorar cómo emerge el comportamiento colectivo a partir de la interacción de regiones neuronales, ilustrando cómo la física ayuda a revelar los principios organizativos del cerebro.
+
+<a href="https://youtube.com/playlist?list=PLWIxE7pko_NWbbuvuXRSkuUscIorw0W-Q&amp;si=OTS5wURRlD6XPgga"><i class="fa-brands fa-youtube"></i> Videos (en español)</a> &nbsp;·&nbsp;
+<a href="https://github.com/biofisicaguatemala/Neurociencia-2025"><i class="fa-brands fa-github"></i> Repositorio</a>
 
 <hr class="section-divider">
 

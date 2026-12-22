@@ -1,12 +1,12 @@
-// Program calendar: reads the school's public Google Calendar on every page load
-// and shows it with FullCalendar, colouring each event by its speaker.
+// Program calendar: reads the events of the school
+// and shows them with FullCalendar, colouring each event by its speaker.
 //
 // Speaker = the text in the last parentheses of the event title,
 //   e.g. "Redes Neuronales (Edith Villegas)" -> "Edith Villegas".
 // Each speaker has the colour used in the original Google Calendar; events without a speaker are red.
 //
 // Settings come from data-* attributes on #program-calendar (see _includes/program_calendar.liquid).
-// Events are read from assets/json/program-events.json (updated hourly by a GitHub workflow).
+// Events are read from assets/json/program-events.json (edited by hand, times in UTC).
 // Clicking an event shows its time and, if the speaker has an entry in _data/materiales.yml (the same
 // file as the Materiales page), the course description and links (embedded as JSON in #program-details-data).
 
@@ -97,8 +97,7 @@
     return html;
   }
 
-  // Events come from a file saved by the "Update program calendar" GitHub workflow
-  // (bin/update_program_calendar.py), which downloads the public Google Calendar every hour.
+  // Events come from the hand-edited JSON file named in data-events.
   async function fetchEvents(cfg) {
     const res = await fetch(cfg.eventsUrl, { cache: "no-cache" });
     if (!res.ok) throw new Error(res.statusText);

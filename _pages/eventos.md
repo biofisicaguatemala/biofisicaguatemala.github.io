@@ -4,6 +4,7 @@ title: Eventos
 permalink: /eventos/
 description: Escuelas, talleres y otras actividades del colectivo.
 nav: true
+nav_order: 1
 ---
 
 {% comment %}
@@ -14,7 +15,7 @@ Events are shown from newest to oldest, using start_date.
 {% assign sorted_events = site.eventos | sort: "start_date" | reverse %}
 
 <div class="projects eventos">
-  <div class="row row-cols-1 row-cols-md-3">
+  <div class="row">
     {% for project in sorted_events %}
       {% include projects.liquid %}
     {% endfor %}
