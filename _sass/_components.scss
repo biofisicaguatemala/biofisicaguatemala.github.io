@@ -286,3 +286,22 @@ hr.section-divider {
   border-top: 2px solid var(--global-theme-color);
   margin: 2.5rem 0 1.5rem;
 }
+
+// Cards on the Eventos page: every poster gets the same size, showing its top part
+.eventos {
+  .card-img-top {
+    height: 240px;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  .card-title {
+    font-size: 1.25rem;
+  }
+}
+
+// Smaller photos on the event pages, all with the same shape
+.event-photo-small {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}

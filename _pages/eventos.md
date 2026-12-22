@@ -13,7 +13,7 @@ Events are shown from newest to oldest, using start_date.
 
 {% assign sorted_events = site.eventos | sort: "start_date" | reverse %}
 
-<div class="projects">
+<div class="projects eventos">
   <div class="row row-cols-1 row-cols-md-3">
     {% for project in sorted_events %}
       {% include projects.liquid %}
