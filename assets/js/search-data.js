@@ -9,7 +9,14 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-materiales",
+  },{id: "nav-eventos",
+          title: "Eventos",
+          description: "Escuelas, talleres y otras actividades del colectivo.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/eventos/";
+          },
+        },{id: "nav-materiales",
           title: "Materiales",
           description: "Materiales de los cursos de la escuela.",
           section: "Navigation",
@@ -30,47 +37,24 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/ubicacion/";
           },
-        },{
-        id: 'social-cv',
-        title: 'CV',
+        },{id: "eventos-primera-escuela-de-biofísica-de-guatemala-2025",
+          title: 'Primera Escuela de Biofísica de Guatemala 2025',
+          description: "26 de noviembre – 5 de diciembre de 2025, Universidad del Valle de Guatemala",
+          section: "Eventos",handler: () => {
+              window.location.href = "/eventos/escuela-biofisica-2025/";
+            },},{
+        id: 'social-instagram',
+        title: 'Instagram',
         section: 'Socials',
         handler: () => {
-          window.open("/assets/pdf/example_pdf.pdf", "_blank");
+          window.open("https://instagram.com/biofisicagt", "_blank");
         },
       },{
-        id: 'social-email',
-        title: 'email',
+        id: 'social-youtube',
+        title: 'YouTube',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%79%6F%75@%65%78%61%6D%70%6C%65.%63%6F%6D", "_blank");
-        },
-      },{
-        id: 'social-inspire',
-        title: 'Inspire HEP',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://inspirehep.net/authors/1010907", "_blank");
-        },
-      },{
-        id: 'social-rss',
-        title: 'RSS Feed',
-        section: 'Socials',
-        handler: () => {
-          window.open("/feed.xml", "_blank");
-        },
-      },{
-        id: 'social-scholar',
-        title: 'Google Scholar',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://scholar.google.com/citations?user=qc6CJjYAAAAJ", "_blank");
-        },
-      },{
-        id: 'social-custom_social',
-        title: 'Custom_social',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://www.alberteinstein.com/", "_blank");
+          window.open("https://youtube.com/@BiofisicaGuatemala", "_blank");
         },
       },{
       id: 'light-theme',
