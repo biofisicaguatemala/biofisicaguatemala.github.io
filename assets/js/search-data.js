@@ -39,7 +39,7 @@ ninja.data = [{
           },
         },{id: "eventos-primera-escuela-de-biofísica-de-guatemala-2025",
           title: 'Primera Escuela de Biofísica de Guatemala 2025',
-          description: "26 de noviembre – 5 de diciembre de 2025, Universidad del Valle de Guatemala",
+          description: "26 de noviembre – 5 de diciembre de 2025, Universidad del Valle de Guatemala, Guatemala.",
           section: "Eventos",handler: () => {
               window.location.href = "/eventos/escuela-biofisica-2025/";
             },},{
