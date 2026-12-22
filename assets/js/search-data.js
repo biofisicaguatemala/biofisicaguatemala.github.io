@@ -16,6 +16,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/eventos/";
           },
+        },{id: "nav-personas",
+          title: "Personas",
+          description: "Integrantes del colectivo.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/personas/";
+          },
         },{id: "dropdown-primera-escuela-de-biofísica-de-guatemala-2025",
               title: "Primera Escuela de Biofísica de Guatemala 2025",
               description: "",
