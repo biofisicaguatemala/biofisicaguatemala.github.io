@@ -45,11 +45,33 @@ footer.sticky-bottom {
   margin-bottom: 4rem; // leave room above the fixed footer
 
   img {
-    height: 60px;
+    height: 72px;
+    padding: 6px 8px;
     width: auto;
     max-width: 100%;
     object-fit: contain;
     background: #fff; // logos have white backgrounds; keeps them tidy in dark mode
     border-radius: 6px;
+  }
+}
+
+// Social media links above the partner logos
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 3rem;
+  font-size: 2rem;
+
+  a {
+    color: var(--global-text-color);
+
+    &:hover {
+      color: var(--global-theme-color);
+    }
+  }
+
+  + .partner-logos {
+    margin-top: 1.5rem;
   }
 }
