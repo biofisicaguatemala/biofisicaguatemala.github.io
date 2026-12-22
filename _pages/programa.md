@@ -8,9 +8,9 @@ nav_order:
 calendar: true
 ---
 
-📅 Fechas: 23 de noviembre al 4 de diciembre del 2026
+📅 Fechas: 
 
-🕝 Horarios: 9:00 am a 4:00 pm de Honduras
+🕝 Horarios: 
 
 {% include program_calendar.liquid start='2026-11-23' end='2026-12-04' %}
 
