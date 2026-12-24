@@ -35,12 +35,16 @@ Para más información, consulta la página del [ICTP](https://indico.ictp.it/ev
 
 _Daniela Pinto, New York University_
 
+El curso parte de los fundamentos de Python y pandas para cargar, explorar y limpiar datos. Después aborda cómo visualizar datos de forma honesta y cómo construir y evaluar modelos de clasificación, desde la regresión logística hasta Random Forest y SVM. Termina con una introducción a los agentes basados en LLM: herramientas, memoria, RAG, planificación y sistemas multiagente.
+
 <a href="https://dapivei.github.io/escuela-machine-learning-honduras-2026/"><i class="fa-solid fa-file-lines"></i> Diapositivas</a> &nbsp;·&nbsp;
 <a href="https://github.com/dapivei/escuela-machine-learning-honduras-2026"><i class="fa-brands fa-github"></i> Ejercicios</a>
 
 ### 2. Introducción al Machine Learning & Redes Neuronales
 
 _Edith Villegas, ICTP_
+
+Introducción a la inteligencia artificial y al aprendizaje automático, Linux y la terminal, teoría de redes neuronales, redes convolucionales y autocodificadores, transformers y modelos de lenguaje, prácticas con PyTorch y HuggingFace.
 
 <a href="https://edithvillegas.github.io/introduccion-ml-redes-neuronales/"><i class="fa-solid fa-file-lines"></i> Diapositivas</a> &nbsp;·&nbsp;
 <a href="https://youtube.com/playlist?list=PLUyGr4yhre-M"><i class="fa-brands fa-youtube"></i> Videos</a> &nbsp;·&nbsp;
@@ -50,13 +54,16 @@ _Edith Villegas, ICTP_
 
 _Carlos Soto, OGS_
 
+Introducción de métodos supervisados y no supervisados: Principal Component Analysis, regresión lineal, multilineal y logística, y métodos iterativos de minimización.
+
 <a href="https://carlossoto362.github.io/pwf_honduras_slides/main.html"><i class="fa-solid fa-file-lines"></i> Diapositivas</a> &nbsp;·&nbsp;
-<a href="https://youtube.com/playlist?list=PLHO7gQP4feVU"><i class="fa-brands fa-youtube"></i> Videos</a> &nbsp;·&nbsp;
 <a href="https://github.com/carlossoto362/pwf_honduras_slides"><i class="fa-brands fa-github"></i> Ejercicios</a>
 
 ### 4. Aprendizaje no Supervisado
 
 _Alex Rodríguez, UNITS_
+
+Curso de aprendizaje automático no supervisado. Cubre técnicas de reducción de dimensionalidad y algoritmos de agrupamiento (clustering), desde los más sencillos hasta métodos avanzados.
 
 <a href="https://machine-learning-honduras.org/assets/html/dimred_map_notebook_es.html"><i class="fa-solid fa-file-lines"></i> Reducción de dimensionalidad</a> &nbsp;·&nbsp;
 <a href="https://machine-learning-honduras.org/assets/pdf/UL_clustering_1_kmeans.pdf"><i class="fa-solid fa-file-lines"></i> Clustering</a> &nbsp;·&nbsp;
@@ -66,11 +73,15 @@ _Alex Rodríguez, UNITS_
 
 _Benjamín Rodríguez, Instituto Nacional de Estadística de Guatemala_
 
+Aplicación de PCA y K-means en estudios demográficos y socioeconómicos en los municipios de Guatemala.
+
 <a href="https://benjaroagui.github.io/pwf_ml/slides.html"><i class="fa-solid fa-file-lines"></i> Diapositivas</a>
 
 ### 6. Machine Learning para Políticas Públicas
 
 _Elena Villalobos, Tecnológico de Monterrey_
+
+Análisis de los incidentes de emergencia reportados en la Ciudad de México y preparación de los datos para modelos de machine learning, usando DuckDB, SQL y Python.
 
 <a href="https://ldatalab.github.io/emergency-incident-ml/"><i class="fa-solid fa-file-lines"></i> Diapositivas</a> &nbsp;·&nbsp;
 <a href="https://www.youtube.com/watch?v=Vqgwc1m2wE8"><i class="fa-brands fa-youtube"></i> Video 1</a> &nbsp;·&nbsp;
@@ -81,6 +92,8 @@ _Elena Villalobos, Tecnológico de Monterrey_
 
 _Edgar Carrera, Universidad San Francisco de Quito_
 
+Introducción a la física mínima necesaria, a los datos abiertos del experimento CMS (CMS Open Data) y a los jets y transformers. En la sesión práctica se entrena un _Particle Transformer_ pequeño para clasificar jets de CMS en tres clases: H → bb̄, H → cc̄ y fondo QCD. El notebook está en español y corre en Colab gratuito, sin instalación ni GPU. Es una adaptación de la lección creada por Jorge Muñoz y José Ochoa para el CMS Open Data Workshop 2026.
+
 <a href="https://raw.githubusercontent.com/Leopard-USFQ/pwf_mlworkshop_honduras2026/main/presentacion/PWF_ML_Honduras_2026_ECarrera_v3.pdf"><i class="fa-solid fa-file-lines"></i> Diapositivas</a> &nbsp;·&nbsp;
 <a href="https://www.youtube.com/watch?v=5s6Buw8msz4"><i class="fa-brands fa-youtube"></i> Video</a> &nbsp;·&nbsp;
 <a href="https://github.com/Leopard-USFQ/pwf_mlworkshop_honduras2026"><i class="fa-brands fa-github"></i> Ejercicios</a>
@@ -88,6 +101,8 @@ _Edgar Carrera, Universidad San Francisco de Quito_
 ### 8. Introducción a la Neurociencia
 
 _Joshua Lemus, UNIMORE_
+
+Introducción a la neurociencia: qué son las neuronas y cómo funcionan, los principales tipos de datos neurofisiológicos y médicos (como ECG y resonancia magnética) y modelos sencillos para describirlos y analizarlos.
 
 <a href="https://www.youtube.com/watch?v=3AbZxQt_mu4"><i class="fa-brands fa-youtube"></i> Video 1</a> &nbsp;·&nbsp;
 <a href="https://www.youtube.com/watch?v=V6SHaagRwo0"><i class="fa-brands fa-youtube"></i> Video 2</a> &nbsp;·&nbsp;
