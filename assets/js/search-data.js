@@ -23,7 +23,14 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/personas/";
           },
-        },{id: "dropdown-primera-escuela-de-biofísica-de-guatemala-2025",
+        },{id: "dropdown-escuela-de-machine-learning-honduras-2026",
+              title: "Escuela de Machine Learning, Honduras 2026",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/eventos/escuela-machine-learning-honduras-2026/";
+              },
+            },{id: "dropdown-primera-escuela-de-biofísica-de-guatemala-2025",
               title: "Primera Escuela de Biofísica de Guatemala 2025",
               description: "",
               section: "Dropdown",
@@ -35,6 +42,11 @@ ninja.data = [{
           description: "26 de noviembre – 5 de diciembre de 2025, Universidad del Valle de Guatemala, Guatemala.",
           section: "Eventos",handler: () => {
               window.location.href = "/eventos/escuela-biofisica-2025/";
+            },},{id: "eventos-escuela-de-teoría-y-aplicaciones-de-machine-learning-honduras-2026",
+          title: 'Escuela de Teoría y Aplicaciones de Machine Learning, Honduras 2026',
+          description: "23 de noviembre – 4 de diciembre de 2026, Universidad Nacional Autónoma de Honduras, Tegucigalpa.",
+          section: "Eventos",handler: () => {
+              window.location.href = "/eventos/escuela-machine-learning-honduras-2026/";
             },},{
         id: 'social-instagram',
         title: 'Instagram',
