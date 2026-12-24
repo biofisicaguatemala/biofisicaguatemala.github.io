@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://biofisicaguatemala.github.io/sitemap.xml
+Sitemap: https://colectivozompopo.github.io/sitemap.xml
