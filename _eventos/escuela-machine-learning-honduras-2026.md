@@ -75,7 +75,10 @@ _Benjamín Rodríguez, Instituto Nacional de Estadística de Guatemala_
 
 Aplicación de PCA y K-means en estudios demográficos y socioeconómicos en los municipios de Guatemala.
 
-<a href="https://benjaroagui.github.io/pwf_ml/slides.html"><i class="fa-solid fa-file-lines"></i> Diapositivas</a>
+<a href="https://benjaroagui.github.io/pwf_ml/slides.html"><i class="fa-solid fa-file-lines"></i> Diapositivas</a> &nbsp;·&nbsp;
+<a href="https://www.youtube.com/watch?v=AfF-MabBugk"><i class="fa-brands fa-youtube"></i> Video</a> &nbsp;·&nbsp;
+<a href="https://github.com/benjaroagui/pwf_ml"><i class="fa-brands fa-github"></i> Ejercicios</a> &nbsp;·&nbsp;
+<a href="https://colab.research.google.com/drive/1jfP1LbwRMt7ddaAhOzZpIydTJHwYPmgW?usp=sharing"><i class="fa-solid fa-code"></i> Notebook</a>
 
 ### 6. Machine Learning para Políticas Públicas
 
