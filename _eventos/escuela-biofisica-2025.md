@@ -71,7 +71,7 @@ _Sesiones prácticas: Joshua Lemus_
 ¿Cómo podemos modelar el cerebro como un sistema físico? Este módulo introduce los principios de los modelos cerebrales completos que reproducen patrones medibles de actividad neuronal utilizando anatomía, conectividad y dinámica. Los participantes construirán y analizarán modelos dinámicos simplificados para explorar cómo emerge el comportamiento colectivo a partir de la interacción de regiones neuronales, ilustrando cómo la física ayuda a revelar los principios organizativos del cerebro.
 
 <a href="https://youtube.com/playlist?list=PLWIxE7pko_NWbbuvuXRSkuUscIorw0W-Q&amp;si=OTS5wURRlD6XPgga"><i class="fa-brands fa-youtube"></i> Videos (en español)</a> &nbsp;·&nbsp;
-<a href="https://github.com/biofisicaguatemala/Neurociencia-2025"><i class="fa-brands fa-github"></i> Repositorio</a>
+<a href="https://github.com/colectivozompopo/Neurociencia-2025"><i class="fa-brands fa-github"></i> Repositorio</a>
 
 <hr class="section-divider">
 
